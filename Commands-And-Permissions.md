@@ -6,7 +6,7 @@
 
 ----
 # Player Commands
-There commands are intended to be used by players.
+These commands are intended to be used by players.
 
 ----
 #### `/killstreak`
