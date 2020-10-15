@@ -1,6 +1,6 @@
 # KillStreak Wiki
 [**Home**](https://github.com/ThePlay3r/ServerCore/wiki) <br>
-[**Spigot Page**](#)
+[**Spigot Page**](#) <br>
 [**MC-Market Page**](#)
 
 ### 🔧 Setup
