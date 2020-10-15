@@ -17,6 +17,10 @@ killstreaks:
   end: 4 # Maximum kills of player to see this killstreak. (Should be lower than next killstreak's minimum)
   broadcast: false # Decides if messages in "broadcast-message" will be broadcasted.
   broadcast-message: # List of messages to be broadcasted.
+  # Available placeholders:
+  # %killer - Player who killed the victim.
+  # %victim - Player who got killed.
+  # %killstreak - Current killstreak of killer.
    - "Message 1"
    - "Noone will ever see this! Haha!"
   title: ... # PLJRApi's Configuration
@@ -40,11 +44,6 @@ killstreaks:
   start: 5
   end: 5
   broadcast: true
-  # For example purposes, let's assume the player's name is "9hx" and the player he has killed is "Bob"
-  # In that case, broadcasted messages would look like this:
-  # - "§c§lKillStreak!"
-  # - "§e9hx §fkilled §eBob§f!"
-  # - "§fNew player's killstreak is §e5§f!"
   broadcast-message:
    - "&c&lKillStreak!"
    - "&e%killer &fkilled &e%victim&f!"
