@@ -34,5 +34,6 @@ Feel free to create a new [`issue`](https://github.com/ThePlay3r/KillStreak/issu
  <summary>📁 Configuration</summary>
 
 **|** [`Default Configuration`](https://github.com/ThePlay3r/KillStreak/blob/master/src/main/resources/config.yml) <br>
-**|** [`General Usage`](https://github.com/ThePlay3r/PLJRApi/wiki/Configuration-Usage)
+**|** [`General Usage`](https://github.com/ThePlay3r/PLJRApi/wiki/Configuration-Usage) <br>
+**|** [`Plugin Usage`](https://github.com/ThePlay3r/KillStreak/wiki/Configuration-Usage)
 </details>
