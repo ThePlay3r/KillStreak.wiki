@@ -1,5 +1,5 @@
 # KillStreak Wiki
-[**Home**](https://github.com/ThePlay3r/ServerCore/wiki) <br>
+[**Home**](https://github.com/ThePlay3r/KillStreak/wiki) <br>
 [**Spigot Page**](#) <br>
 [**MC-Market Page**](#)
 
