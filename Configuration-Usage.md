@@ -24,7 +24,7 @@ killstreaks:
    - "Message 1"
    - "Noone will ever see this! Haha!"
   title: ... # PLJRApi's Configuration
-  sounds: ... # PLJRApi's Configuration
+  sound: ... # PLJRApi's Configuration
  
  # In this example, player will receive the killstreak if he has killed between 0 and 4 players.
  # Messages "Message 1" and "Noone will ever see this! Haha!" will be broadcasted to all players.
@@ -49,7 +49,7 @@ killstreaks:
    - "&e%killer &fkilled &e%victim&f!"
    - "&fNew player's killstreak is &e%killstreak&f!"
   title: ...
-  sounds: ...
+  sound: ...
 
  # In this example, player will receive the killstreak if he killed more than 5 players practically infinitely.
  example-3:
@@ -58,4 +58,4 @@ killstreaks:
   broadcast: false
   broadcast-message: {}
   title: ...
-  sounds: ...
+  sound: ...
